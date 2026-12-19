@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="794" height="560" viewBox="0 0 794 560">
+  <defs>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#6747a0" stroke-width="1" opacity=".22"/>
+    </pattern>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#eadcff"/>
+      <stop offset="1" stop-color="#a88ae7"/>
+    </linearGradient>
+  </defs>
+  <rect width="794" height="560" fill="url(#bg)"/>
+  <rect width="794" height="560" fill="url(#grid)"/>
+  <g font-family="Georgia,serif" font-size="54" font-weight="bold" fill="#7451b2" opacity=".35">
+    <text x="16" y="97">25%</text>
+    <text x="612" y="126">x²</text>
+    <text x="7" y="370">πr²</text>
+    <text x="650" y="400">√9</text>
+  </g>
+  <!-- A pair of examination sheets -->
+  <g transform="translate(193 38) rotate(10 215 210)">
+    <rect x="10" y="10" width="416" height="432" rx="8" fill="#4a326e" opacity=".42"/>
+    <rect width="416" height="432" rx="8" fill="#f3e7ba" stroke="#202020" stroke-width="6"/>
+    <path d="M36 58H380M36 82H380M36 115H265M36 145H380M36 177H380M36 209H304M36 240H300M36 272H380M36 304H380M36 336H220" stroke="#a79767" stroke-width="5" opacity=".8"/>
+  </g>
+  <g transform="translate(156 29) rotate(-5 215 210)">
+    <rect x="8" y="9" width="416" height="436" rx="8" fill="#4a326e" opacity=".45"/>
+    <rect width="416" height="436" rx="8" fill="#fffdf3" stroke="#202020" stroke-width="6"/>
+    <rect x="22" y="22" width="372" height="75" rx="5" fill="#c6a9ff" stroke="#202020" stroke-width="3"/>
+    <text x="208" y="57" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="31" fill="#211332">ARKUSZ</text>
+    <text x="208" y="83" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="19" letter-spacing="3" fill="#211332">MATEMATYKA</text>
+    <g fill="#282528" font-family="Georgia,serif" font-weight="bold">
+      <text x="27" y="145" font-size="27">1.</text>
+      <text x="76" y="145" font-size="29">3x + 5 = 20</text>
+      <text x="27" y="238" font-size="27">2.</text>
+      <text x="76" y="238" font-size="29">25% · 80 = ?</text>
+      <text x="27" y="328" font-size="27">3.</text>
+    </g>
+    <g fill="none" stroke="#29252d" stroke-width="3">
+      <rect x="76" y="162" width="26" height="26" rx="3"/>
+      <rect x="155" y="162" width="26" height="26" rx="3"/>
+      <rect x="234" y="162" width="26" height="26" rx="3"/>
+      <rect x="313" y="162" width="26" height="26" rx="3"/>
+      <path d="M76 267H348M76 282H300" stroke="#aaa3b1" stroke-width="4"/>
+      <path d="M82 397V311L229 397Z" fill="#d6c6ff" stroke-width="4"/>
+      <path d="M82 377H102V397" stroke-width="3"/>
+    </g>
+    <g font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#29252d">
+      <text x="112" y="182">3</text><text x="192" y="182">5</text><text x="270" y="182">8</text><text x="350" y="182">9</text>
+    </g>
+    <path d="M158 173l9 10 15-21" fill="none" stroke="#24953e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Pencil next to the worksheet -->
+  <g transform="translate(672 132) rotate(29)">
+    <path d="M-5 3H33V251L14 294 -5 251Z" fill="#392c4e" opacity=".35" transform="translate(7 5)"/>
+    <path d="M-5 3H33V251L14 294 -5 251Z" fill="#f7c83f" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M8 3V251M21 3V251" stroke="#c38017" stroke-width="3"/>
+    <path d="M-5 251H33L14 294Z" fill="#eac29a" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M7 278H21L14 294Z" fill="#222"/>
+    <rect x="-5" y="-19" width="38" height="27" rx="7" fill="#e7858c" stroke="#222" stroke-width="5"/>
+  </g>
+</svg>
